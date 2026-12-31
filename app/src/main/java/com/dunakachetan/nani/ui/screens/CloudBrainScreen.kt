@@ -227,7 +227,7 @@ fun CloudBrainScreen(vm: NaniViewModel) {
     }
 
     selectedProvider?.let { current ->
-        val fresh = snap.providers.firstOrNull { it.id == current.id } ?: current
+        val fresh = snap.providers.firstOrNull { it.spec.id == current.spec.id } ?: current
         ProviderConfigDialog(
             provider = fresh,
             vm = vm,
