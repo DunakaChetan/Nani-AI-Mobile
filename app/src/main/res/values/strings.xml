@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nani AI</string>
+    <string name="accessibility_service_label">Nani AI Phone Control</string>
+    <string name="accessibility_service_description">Allows Nani AI to read visible screen buttons, tap controls, scroll, and type on your behalf when you ask.</string>
+</resources>

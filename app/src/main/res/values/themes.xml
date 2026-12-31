@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.NaniAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#12131A</item>
+        <item name="android:statusBarColor">#12131A</item>
+        <item name="android:navigationBarColor">#12131A</item>
+    </style>
+</resources>
